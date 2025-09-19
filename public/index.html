@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calligraphy Gallery</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Calligraphy Gallery</h1>
+    <p>Explore public‑domain calligraphy works (via The Met Open Access).</p>
+    <form id="searchForm" class="search-bar">
+      <input type="text" name="q" id="q" placeholder="Search title, artist, script…" />
+      <select id="script">
+        <option value="">All scripts</option>
+        <option value="arabic">Arabic</option>
+        <option value="chinese">Chinese</option>
+        <option value="latin">Latin</option>
+        <option value="japanese">Japanese</option>
+        <option value="persian">Persian</option>
+      </select>
+      <button type="submit">Search</button>
+      <button type="button" id="clearBtn">Clear</button>
+    </form>
+  </header>
+
+  <main class="container">
+    <div id="grid" class="grid"></div>
+    <div id="emptyState" class="empty hidden">No matches. Try a different query.</div>
+  </main>
+
+  <footer class="container foot">
+    <small>
+      Images & data: The Met Open Access (CC0). This site is for educational use.
+    </small>
+  </footer>
+
+  <!-- Lightbox (starts hidden) -->
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+    <button id="closeLightbox" class="close" aria-label="Close">×</button>
+    <img id="lbImg" alt="" />
+    <div id="lbMeta" class="meta"></div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
